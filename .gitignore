@@ -1,0 +1,23 @@
+# Angular
+Frontend/node_modules/
+Frontend/.angular/
+Frontend/dist/
+
+# Spring Boot
+Backend/target/
+
+# Eclipse
+Backend/.settings/
+Backend/bin/
+Backend/.classpath
+Backend/.project
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

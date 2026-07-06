@@ -1,0 +1,99 @@
+<div class="register-container">
+
+  <mat-card class="register-card">
+
+    <div class="logo">
+      <mat-icon class="logo-icon">
+        menu_book
+      </mat-icon>
+
+      <h1>Library Management System</h1>
+
+      <p>Create your account</p>
+    </div>
+
+    <form [formGroup]="registerForm" (ngSubmit)="register()">
+
+      <mat-form-field appearance="outline">
+        <mat-label>Full Name</mat-label>
+        <input
+          matInput
+          type="text"
+          formControlName="fullName">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Email</mat-label>
+        <input
+          matInput
+          type="email"
+          formControlName="email">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Mobile</mat-label>
+        <input
+          matInput
+          type="text"
+          maxlength="10"
+          formControlName="mobile">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Password</mat-label>
+
+        <input
+          matInput
+          [type]="hide ? 'password' : 'text'"
+          formControlName="password">
+
+        <button
+          mat-icon-button
+          matSuffix
+          type="button"
+          (click)="hide = !hide">
+
+          <mat-icon>
+            {{ hide ? 'visibility_off' : 'visibility' }}
+          </mat-icon>
+
+        </button>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Role</mat-label>
+
+        <mat-select formControlName="role">
+
+          <mat-option value="ADMIN">
+            ADMIN
+          </mat-option>
+
+          <mat-option value="USER">
+            USER
+          </mat-option>
+
+        </mat-select>
+
+      </mat-form-field>
+
+      <button
+        mat-raised-button
+        color="primary"
+        class="register-btn"
+        type="submit">
+
+        Register
+
+      </button>
+
+    </form>
+
+    <p class="login-link">
+      Already have an account?
+      <a routerLink="/login">Login</a>
+    </p>
+
+  </mat-card>
+
+</div>

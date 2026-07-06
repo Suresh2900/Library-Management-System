@@ -1,0 +1,50 @@
+.container {
+    padding: 20px;
+}
+
+mat-card {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+mat-form-field {
+    width: 300px;
+}
+
+/* Header Row */
+.mat-mdc-header-row {
+    background-color: #1976d2;
+}
+
+/* Header Cells */
+.mat-mdc-header-cell {
+    color: white !important;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* Table Cells */
+.mat-mdc-cell,
+.mat-mdc-header-cell {
+    padding: 12px;
+}
+
+.ISSUED {
+    background: #ff9800;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.RETURNED {
+    background: #4caf50;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}

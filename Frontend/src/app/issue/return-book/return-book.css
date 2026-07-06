@@ -1,0 +1,23 @@
+.container{
+    padding:20px;
+}
+
+mat-card{
+    padding:20px;
+}
+
+table{
+    width:100%;
+}
+
+th{
+    font-weight:bold;
+}
+
+button{
+    min-width:90px;
+}
+
+mat-paginator{
+    margin-top:20px;
+}
